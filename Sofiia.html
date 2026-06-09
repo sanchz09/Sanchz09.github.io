@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diseño de Interiores</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:#fff5f8;
+    color:#111;
+}
+
+
+nav{
+    background:black;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav button{
+    background:#f8c8dc;
+    color:black;
+    border:none;
+    padding:10px 18px;
+    margin:5px;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav button:hover{
+    background:white;
+}
+
+header{
+    background:linear-gradient(to right,#f8c8dc,#ffddea);
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:55px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+
+section{
+    display:none;
+    width:90%;
+    max-width:1200px;
+    margin:25px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,.15);
+}
+
+#inicio{
+    display:block;
+}
+
+h2{
+    color:#d87093;
+    margin-bottom:15px;
+}
+
+p,li{
+    line-height:1.7;
+}
+
+
+.card{
+    background:#fff0f5;
+    padding:15px;
+    border-radius:12px;
+    margin:10px 0;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.galeria img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th{
+    background:#f8c8dc;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:10px;
+    text-align:center;
+}
+
+
+.extra button{
+    background:black;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:25px;
+    margin:5px;
+    cursor:pointer;
+}
+
+.extra button:hover{
+    background:#d87093;
+}
+
+
+footer{
+    background:black;
+    color:#f8c8dc;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<button onclick="mostrar('inicio')">🏠 Inicio</button>
+<button onclick="mostrar('quees')">🎨 ¿Qué es?</button>
+<button onclick="mostrar('materias')">📚 Materias</button>
+<button onclick="mostrar('perfil')">👩‍🎓 Perfil</button>
+<button onclick="mostrar('campo')">💼 Campo laboral</button>
+<button onclick="mostrar('especialidades')">✨ Especializaciones</button>
+<button onclick="mostrar('referencias')">📖 Referencias</button>
+</nav>
+
+<header>
+<h1>Diseño de Interiores</h1>
+<p>Transformando espacios en experiencias únicas</p>
+</header>
+
+<section id="inicio">
+
+<h2>Bienvenido</h2>
+
+<div class="card">
+<b>Duración:</b> 4 a 4.5 años
+</div>
+
+<div class="card">
+<b>Modalidad:</b> Presencial y Online
+</div>
+
+<div class="card">
+<b>Ingreso Promedio:</b> $14,928 MXN mensuales
+</div>
+
+<div class="extra">
+<button onclick="dato()">💡 Dato curioso</button>
+<button onclick="salario()">💰 Salario</button>
+<button onclick="universidades()">🎓 Universidades</button>
+</div>
+
+</section>
+
+<section id="quees">
+
+<h2>¿Qué es Diseño de Interiores?</h2>
+
+<p>
+Es el arte y la ciencia de mejorar el interior de un espacio para crear
+un ambiente más estético y funcional para las personas que lo usan.
+Involucra planificación del espacio, selección de colores, muebles,
+iluminación, materiales y elementos decorativos.
+</p>
+
+<div class="galeria">
+<img src="sala.jpg">
+<img src="cocina.jpg">
+<img src="habitacion.jpg">
+</div>
+
+</section>
+
+<section id="materias">
+
+<h2>Plan de Estudios</h2>
+
+<ul>
+<li>Dibujo arquitectónico</li>
+<li>Dibujo técnico</li>
+<li>Representación digital</li>
+<li>Modelado 3D</li>
+<li>Rendering</li>
+<li>Diseño residencial</li>
+<li>Diseño comercial</li>
+<li>Historia del arte</li>
+<li>Ergonomía</li>
+<li>Materiales y acabados</li>
+<li>Instalaciones eléctricas</li>
+<li>Iluminación natural y artificial</li>
+<li>Administración de proyectos</li>
+</ul>
+
+</section>
+
+<section id="perfil">
+
+<h2>Perfil de Ingreso</h2>
+
+<p>
+No se requieren conocimientos previos específicos.
+Se recomienda creatividad, curiosidad por los espacios,
+capacidad de observación y gusto por el arte y la decoración.
+</p>
+
+<table>
+
+<tr>
+<th>Aspecto</th>
+<th>Información</th>
+</tr>
+
+<tr>
+<td>Duración</td>
+<td>4 a 4.5 años</td>
+</tr>
+
+<tr>
+<td>Título</td>
+<td>Licenciatura en Diseño de Interiores</td>
+</tr>
+
+<tr>
+<td>Modalidad</td>
+<td>Presencial y Online</td>
+</tr>
+
+<tr>
+<td>Ingreso Promedio</td>
+<td>$14,928 MXN</td>
+</tr>
+
+</table>
+
+</section>
+
+<section id="campo">
+
+<h2>Campo Laboral</h2>
+
+<ul>
+<li>Diseñador residencial</li>
+<li>Diseñador comercial</li>
+<li>Diseñador corporativo</li>
+<li>Diseñador hotelero</li>
+<li>Diseño de mobiliario</li>
+<li>Supervisor de obra</li>
+<li>Escenografía para cine y TV</li>
+<li>Ambientación de eventos</li>
+<li>Diseño de paisajismo</li>
+<li>Emprendimiento propio</li>
+</ul>
+
+<div class="galeria">
+<img src="oficina.jpg">
+<img src="decoracion.jpg">
+</div>
+
+</section>
+
+<section id="especialidades">
+
+<h2>Especializaciones</h2>
+
+<ul>
+<li>Interiorismo residencial</li>
+<li>Interiorismo comercial</li>
+<li>Iluminación arquitectónica</li>
+<li>Diseño sustentable</li>
+<li>Diseño bioclimático</li>
+<li>Escenografía</li>
+<li>Diseño paramétrico</li>
+<li>Arquitectura efímera</li>
+</ul>
+
+</section>
+
+<section id="referencias">
+
+<h2>Referencias APA 7</h2>
+
+<p>
+Universidad del Valle de México. (s.f.).
+Licenciatura en Diseño de Interiores.
+</p>
+
+<p>
+Universidad Autónoma de Guadalajara. (s.f.).
+Diseño de Interiores, lo que debes saber.
+</p>
+
+<p>
+Universidad Internacional de La Rioja. (s.f.).
+Grado en Diseño de Interiores.
+</p>
+
+<h2>Universidades</h2>
+
+<ul>
+<li><a href="https://uvm.mx" target="_blank">Universidad del Valle de México</a></li>
+<li><a href="https://www.uag.mx" target="_blank">Universidad Autónoma de Guadalajara</a></li>
+<li><a href="https://www.anahuac.mx" target="_blank">Universidad Anáhuac</a></li>
+</ul>
+
+</section>
+
+<footer>
+Proyecto Escolar HTML - Sofia 2026
+</footer>
+
+<script>
+
+function mostrar(id){
+
+let secciones = document.querySelectorAll("section");
+
+secciones.forEach(sec=>{
+sec.style.display="none";
+});
+
+document.getElementById(id).style.display="block";
+
+}
+
+function dato(){
+alert("La psicología del color es una herramienta fundamental en el diseño de interiores.");
+}
+
+function salario(){
+alert("Ingreso promedio en México: $14,928 MXN mensuales.");
+}
+
+function universidades(){
+alert("UVM, UAG, Anáhuac, UNIR y UPC ofrecen programas relacionados.");
+}
+
+</script>
+
+</body>
+<style>html{
+ color:darkviolet;
+ font-size:25px;
+ font-weight:600;
+}
+</style><script>/*Here write your javascript code*/</script></html>
